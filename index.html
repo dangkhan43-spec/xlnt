@@ -732,7 +732,7 @@
             const workImage = document.getElementById('workImage');
 
             if (node.specs && node.specs.length > 0) {
-                workImage.src = node.specs[0].imageUrl || "dan_link_vao_day";
+                workImage.src = node.specs[0].imageUrl || "";
                 document.getElementById('imageLabel').innerText = `Hình ảnh: ${node.specs[0].text}`;
 
                 node.specs.forEach((spec, idx) => {
@@ -746,7 +746,7 @@
                         });
                         div.className = 'flex items-center space-x-2.5 p-3 rounded-xl border border-cyan-500/50 bg-cyan-500/20 text-white transition cursor-pointer shadow-sm';
                         
-                        workImage.src = spec.imageUrl || "dan_link_vao_day";
+                        workImage.src = spec.imageUrl || "";
                         document.getElementById('imageLabel').innerText = `Hình ảnh: ${spec.text}`;
                     };
 
@@ -754,7 +754,7 @@
                 });
             } else {
                 specsContainer.innerHTML = '<p class="text-slate-500 italic">Không có thông số đi kèm.</p>';
-                workImage.src = "dan_link_vao_day";
+                workImage.src = "";
                 document.getElementById('imageLabel').innerText = `Hình ảnh Công trình`;
             }
 
